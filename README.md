@@ -51,6 +51,7 @@ Java와 Spring Boot 기반의 서버 개발을 주로 하고 있습니다. 클�
 |----------|------|
 | [ttutak](https://github.com/rnqhstmd/ttutak) | DDD 기반 Claude Code 개발 자동화 플러그인. "개발해줘" 한마디면 PRD, 설계, 구현, 리뷰, 테스트, PR까지 뚝딱 |
 | [tddak](https://github.com/rnqhstmd/tddak) | TDD 강제 Claude Code 개발 자동화 플러그인. PRD, 설계, RED·GREEN·REFACTOR, 리뷰, 검증까지 테스트 먼저 |
+| [wherewego](https://github.com/rnqhstmd/wherewego) | 커플의 장소 기억을 함께 모으고 발견하는 글로벌 데이트 지도 앱 — 카카오톡 챗봇에 인스타 릴스를 공유하면 AI가 장소를 자동 추출해 Mapbox 3D 지구본 위에 핀을 꽂아줍니다 |
 | [mohashim](https://github.com/rnqhstmd/mohashim) | 감자 캐릭터 '모하'가 집중력을 지켜봐 주는 Mac/Windows 생산성 앱 |
 | [odiya2](https://github.com/rnqhstmd/odiya2) | 약속 시간을 역산해 출발 알림을 보내고, 친구에게 재촉(Nudge)까지 보내는 약속 관리 서비스 |
 | [odiya](https://github.com/rnqhstmd/odiya) | 모임 장소를 공유하고 참석자의 실시간 도착 예정 시간을 알려주는 약속 관리 서비스 |
