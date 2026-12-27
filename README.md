@@ -16,7 +16,7 @@ AI를 개발에 활용하는 방법도 꾸준히 찾고 있습니다. 2026년에
 
 | 이름 | 설명 |
 |------|------|
-| [ttuk-ttak](https://github.com/rnqhstmd/ttuk-ttak) | 팀의 지식, 할 일, 결정을 저장소에 두고 누구의 AI든 먼저 읽고 시작하게 하는 개발 플러그인. 지난 결정과 다른 요청이면 먼저 묻고, 개발은 테스트부터 씁니다. [소개](https://rnqhstmd.github.io/ttuk-ttak/) |
+| [ttuk&#8209;ttak](https://github.com/rnqhstmd/ttuk-ttak) | 팀의 지식, 할 일, 결정을 저장소에 두고 누구의 AI든 먼저 읽고 시작하게 하는 개발 플러그인. 지난 결정과 다른 요청이면 먼저 묻고, 개발은 테스트부터 씁니다. [소개](https://rnqhstmd.github.io/ttuk-ttak/) |
 | [zhuzh](https://github.com/rnqhstmd/zhuzh) | AI가 만든 화면에서 어색한 곳을 짚어 고치는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. [소개](https://rnqhstmd.github.io/zhuzh/) |
 
 ### 프로젝트
@@ -24,7 +24,7 @@ AI를 개발에 활용하는 방법도 꾸준히 찾고 있습니다. 2026년에
 | 이름 | 무엇을 | 만들며 푼 문제 | 기술 |
 |------|------|------|------|
 | [wherewego](https://github.com/rnqhstmd/wherewego) | 카카오톡 챗봇에 릴스를 공유하면 AI가 장소를 찾아 지도에 꽂아주는 데이트 지도 | 로그인 재시도가 커넥션 풀을 바닥내지 않게 [벌크헤드를 트랜잭션 밖으로 옮김](https://github.com/rnqhstmd/ai-dev-notes/blob/main/dev/retry-transaction-bulkhead.md) | Spring Boot, PostgreSQL, Next.js |
-| [realtime-chat](https://github.com/rnqhstmd/realtime-chat) | 특정 시점의 상태를 복원하는 실시간 대화 서버 | DB와 Redis 연결을 끊는 [장애 주입 테스트](https://github.com/rnqhstmd/ai-dev-notes/blob/main/dev/fault-injection.md)로 이벤트가 유실되지 않는지 확인 | Spring Boot, PostgreSQL, Redis |
+| [realtime&#8209;chat](https://github.com/rnqhstmd/realtime-chat) | 특정 시점의 상태를 복원하는 실시간 대화 서버 | DB와 Redis 연결을 끊는 [장애 주입 테스트](https://github.com/rnqhstmd/ai-dev-notes/blob/main/dev/fault-injection.md)로 이벤트가 유실되지 않는지 확인 | Spring Boot, PostgreSQL, Redis |
 | [ecommerce](https://github.com/rnqhstmd/ecommerce) | 주문, 결제, 쿠폰을 다루는 이커머스 서버 | 선착순 쿠폰이 중복 발급되던 문제를 [Redis 원자 연산과 분산 락](https://rnqhstmd.github.io/posts/ecommerce-improvement-journey/)으로 해결 | Spring Boot, MySQL, Redis, Kafka |
 | [odiya2](https://github.com/rnqhstmd/odiya2) | 약속 시간을 역산해 출발 알림을 보내는 약속 관리 앱 | 길찾기 API 무료 한도를 넘지 않게 [이동수단별로 캐시 시간을 나눔](https://rnqhstmd.github.io/posts/odiya-backend-journey/) | Spring Boot, MySQL, Redis, Kafka, SwiftUI |
 | [mohashim](https://github.com/rnqhstmd/mohashim) | 감자 캐릭터 '모하'가 집중력을 지켜봐 주는 앱. [Mac/Windows 다운로드](https://github.com/rnqhstmd/mohashim/releases/latest) | Windows에서 다시 켤 때마다 첫 화면으로 돌아가던 버그 해결 | Tauri, Rust, TypeScript |
