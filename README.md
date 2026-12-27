@@ -31,6 +31,7 @@ AI를 개발에 활용하는 방법도 꾸준히 찾고 있습니다. 2026년에
 
 ### 글
 
+- [단계를 정해 주던 AI 플러그인이 목표만 주게 되기까지](https://rnqhstmd.github.io/posts/from-steps-to-goals/)
 - [Kafka, 제대로 이해하고 쓰자](https://rnqhstmd.github.io/posts/kafka-essential-knowledge/)
 - [이커머스 검색에 Elasticsearch를 붙이면서 배운 것들](https://rnqhstmd.github.io/posts/elasticsearch-adoption-in-ecommerce/)
 - [하네스 엔지니어링: AI 에이전트를 제어하는 기술](https://rnqhstmd.github.io/posts/harness-engineering/)
